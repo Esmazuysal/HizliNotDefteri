@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		DB9CCB442F98FE940035188C /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DB9CCB432F98FE940035188C /* WidgetKit.framework */; };
+		DB9CCB462F98FE940035188C /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DB9CCB452F98FE940035188C /* SwiftUI.framework */; };
+		DB9CCB532F98FE950035188C /* NotWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DB9CCB412F98FE940035188C /* NotWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		DB9CCB212F98E4220035188C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,17 +27,62 @@
 			remoteGlobalIDString = DB9CCB0F2F98E4210035188C;
 			remoteInfo = HizliNotDefteri;
 		};
+		DB9CCB512F98FE950035188C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DB9CCB082F98E4210035188C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DB9CCB402F98FE940035188C;
+			remoteInfo = NotWidgetExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		DB9CCB582F98FE950035188C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DB9CCB532F98FE950035188C /* NotWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		DB9CCB102F98E4210035188C /* HizliNotDefteri.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HizliNotDefteri.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DB9CCB202F98E4220035188C /* HizliNotDefteriTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HizliNotDefteriTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		DB9CCB2A2F98E4220035188C /* HizliNotDefteriUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HizliNotDefteriUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB9CCB412F98FE940035188C /* NotWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB9CCB432F98FE940035188C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		DB9CCB452F98FE940035188C /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		DB9CCB592F98FF840035188C /* NotWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NotWidgetExtension.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		DB9CCB542F98FE950035188C /* Exceptions for "NotWidget" folder in "NotWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DB9CCB402F98FE940035188C /* NotWidgetExtension */;
+		};
+		DB9CCB612F9923300035188C /* Exceptions for "HizliNotDefteri" folder in "NotWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				UzunNot.swift,
+			);
+			target = DB9CCB402F98FE940035188C /* NotWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		DB9CCB122F98E4210035188C /* HizliNotDefteri */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DB9CCB612F9923300035188C /* Exceptions for "HizliNotDefteri" folder in "NotWidgetExtension" target */,
+			);
 			path = HizliNotDefteri;
 			sourceTree = "<group>";
 		};
@@ -43,6 +94,14 @@
 		DB9CCB2D2F98E4220035188C /* HizliNotDefteriUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = HizliNotDefteriUITests;
+			sourceTree = "<group>";
+		};
+		DB9CCB472F98FE940035188C /* NotWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DB9CCB542F98FE950035188C /* Exceptions for "NotWidget" folder in "NotWidgetExtension" target */,
+			);
+			path = NotWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,15 +128,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		DB9CCB3E2F98FE940035188C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB9CCB462F98FE940035188C /* SwiftUI.framework in Frameworks */,
+				DB9CCB442F98FE940035188C /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		DB9CCB072F98E4210035188C = {
 			isa = PBXGroup;
 			children = (
+				DB9CCB592F98FF840035188C /* NotWidgetExtension.entitlements */,
 				DB9CCB122F98E4210035188C /* HizliNotDefteri */,
 				DB9CCB232F98E4220035188C /* HizliNotDefteriTests */,
 				DB9CCB2D2F98E4220035188C /* HizliNotDefteriUITests */,
+				DB9CCB472F98FE940035188C /* NotWidget */,
+				DB9CCB422F98FE940035188C /* Frameworks */,
 				DB9CCB112F98E4210035188C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +159,18 @@
 				DB9CCB102F98E4210035188C /* HizliNotDefteri.app */,
 				DB9CCB202F98E4220035188C /* HizliNotDefteriTests.xctest */,
 				DB9CCB2A2F98E4220035188C /* HizliNotDefteriUITests.xctest */,
+				DB9CCB412F98FE940035188C /* NotWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		DB9CCB422F98FE940035188C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DB9CCB432F98FE940035188C /* WidgetKit.framework */,
+				DB9CCB452F98FE940035188C /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +183,12 @@
 				DB9CCB0C2F98E4210035188C /* Sources */,
 				DB9CCB0D2F98E4210035188C /* Frameworks */,
 				DB9CCB0E2F98E4210035188C /* Resources */,
+				DB9CCB582F98FE950035188C /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				DB9CCB522F98FE950035188C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				DB9CCB122F98E4210035188C /* HizliNotDefteri */,
@@ -163,6 +246,28 @@
 			productReference = DB9CCB2A2F98E4220035188C /* HizliNotDefteriUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		DB9CCB402F98FE940035188C /* NotWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB9CCB552F98FE950035188C /* Build configuration list for PBXNativeTarget "NotWidgetExtension" */;
+			buildPhases = (
+				DB9CCB3D2F98FE940035188C /* Sources */,
+				DB9CCB3E2F98FE940035188C /* Frameworks */,
+				DB9CCB3F2F98FE940035188C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DB9CCB472F98FE940035188C /* NotWidget */,
+			);
+			name = NotWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = NotWidgetExtension;
+			productReference = DB9CCB412F98FE940035188C /* NotWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +289,9 @@
 						CreatedOnToolsVersion = 16.4;
 						TestTargetID = DB9CCB0F2F98E4210035188C;
 					};
+					DB9CCB402F98FE940035188C = {
+						CreatedOnToolsVersion = 16.4;
+					};
 				};
 			};
 			buildConfigurationList = DB9CCB0B2F98E4210035188C /* Build configuration list for PBXProject "HizliNotDefteri" */;
@@ -203,6 +311,7 @@
 				DB9CCB0F2F98E4210035188C /* HizliNotDefteri */,
 				DB9CCB1F2F98E4220035188C /* HizliNotDefteriTests */,
 				DB9CCB292F98E4220035188C /* HizliNotDefteriUITests */,
+				DB9CCB402F98FE940035188C /* NotWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +332,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		DB9CCB282F98E4220035188C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB9CCB3F2F98FE940035188C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +369,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		DB9CCB3D2F98FE940035188C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +388,11 @@
 			isa = PBXTargetDependency;
 			target = DB9CCB0F2F98E4210035188C /* HizliNotDefteri */;
 			targetProxy = DB9CCB2B2F98E4220035188C /* PBXContainerItemProxy */;
+		};
+		DB9CCB522F98FE950035188C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DB9CCB402F98FE940035188C /* NotWidgetExtension */;
+			targetProxy = DB9CCB512F98FE950035188C /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -391,6 +519,7 @@
 				CODE_SIGN_ENTITLEMENTS = HizliNotDefteri/HizliNotDefteri.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
@@ -428,6 +557,7 @@
 				CODE_SIGN_ENTITLEMENTS = HizliNotDefteri/HizliNotDefteri.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
@@ -543,6 +673,67 @@
 			};
 			name = Release;
 		};
+		DB9CCB562F98FE950035188C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = NotWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.esma.HizliNotDefteri.NotWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DB9CCB572F98FE950035188C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = NotWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.esma.HizliNotDefteri.NotWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -578,6 +769,15 @@
 			buildConfigurations = (
 				DB9CCB3B2F98E4220035188C /* Debug */,
 				DB9CCB3C2F98E4220035188C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB9CCB552F98FE950035188C /* Build configuration list for PBXNativeTarget "NotWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB9CCB562F98FE950035188C /* Debug */,
+				DB9CCB572F98FE950035188C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
